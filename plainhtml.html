@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Empleados Empresa</title>
+</head>
+<body>
+
+  <script type="module">
+    import Cl_cEmpresa from "./dist/controllers/Cl_cEmpresa.js";
+    new Cl_cEmpresa();
+  </script>
+
+  <section id="vEmpresa">
+    <h2>Empleados Empresa</h2>
+    
+    <button id="Empresa_btAceptar">Agregar Empleado</button>
+    
+    <br><br><hr><br>
+
+    <div>
+      Cantidad de hombres que trabajan en la empresa: <span id="Empresa_lblTotalHombres">0</span>
+    </div>
+
+    <div>
+      Porcentaje de mujeres que trabajan en la empresa: <span id="Empresa_lblPorcentajeMujeres">0%</span>
+    </div>
+
+    <div>
+      Total empleados registrados: <span id="Empresa_lblRegistro">0</span>
+    </div>
+  </section>
+
+  <section id="Empleado" hidden>
+    <h3>Procesar Empleado</h3>
+    
+    <label>Ingrese el nombre:
+      <input type="text" id="Empleado_inNombre" placeholder="Ej: Mary">
+    </label>
+    
+    <br><br>
+
+    <label>Ingrese el sexo (M/F):
+      <input type="text" id="Empleado_inSexo" placeholder="Ej: F">
+    </label>
+    
+    <br><br>
+    
+    <button id="Empleado_btCancelar">Cancelar</button>
+    <button id="Empleado_btAceptar">Aceptar</button>
+  </section>
+
+</body>
+</html>
